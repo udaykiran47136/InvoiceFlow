@@ -1,0 +1,4 @@
+ERROR line 3: invalid literal for int() with base 10: 'bad'
+ERROR line 4: tax_rate must be between 0 and 100
+ERROR line 5: wrong number of columns
+{"status": "ROW_ERRORS", "accepted": 1, "rejected": 3}
